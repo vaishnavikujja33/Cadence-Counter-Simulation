@@ -1,0 +1,9 @@
+xcelium.d/
+xrun.log
+xrun.history
+*.dsn
+*.trn
+*.shm
+*.vcd
+*.fsdb
+*.log
