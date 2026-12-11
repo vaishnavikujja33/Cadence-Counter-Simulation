@@ -38,3 +38,6 @@ Design and functional simulation of an 8-bit counter using Verilog HDL and Caden
 - Testbench development
 - Clock and asynchronous reset behavior
 - Compilation, elaboration and simulation using Cadence Xcelium
+## Simulation Waveform
+
+![Counter Simulation Waveform](screenshots/counter_waveform.png)
